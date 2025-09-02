@@ -1,0 +1,20 @@
+{
+  "name": "minimal-node-http-api",
+  "version": "1.0.0",
+  "description": "A minimal Node.js HTTP API with a single /hello route",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js",
+    "test": "jest"
+  },
+  "keywords": ["http", "api", "minimal", "node"],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "nodemon": "^3.0.2",
+    "supertest": "^6.3.3"
+  }
+}

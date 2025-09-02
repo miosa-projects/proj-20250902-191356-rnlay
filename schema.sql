@@ -1,0 +1,7 @@
+-- This minimal API does not use a database.
+-- If you later add persistence, define your schema here.
+-- Example:
+-- CREATE TABLE IF NOT EXISTS greetings (
+--   id SERIAL PRIMARY KEY,
+--   message TEXT NOT NULL
+-- );
